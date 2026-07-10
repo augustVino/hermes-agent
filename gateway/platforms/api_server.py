@@ -3903,6 +3903,7 @@ class APIServerAdapter(BasePlatformAdapter):
                     "tool": tool_name,
                     "duration": round(kwargs.get("duration", 0), 3),
                     "error": kwargs.get("is_error", False),
+                    "result": kwargs.get("result"),
                 })
             elif event_type == "reasoning.available":
                 _push({
